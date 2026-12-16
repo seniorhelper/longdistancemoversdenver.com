@@ -17,6 +17,15 @@
     var addr = a.getAttribute("data-mu").split("").reverse().join("") + "@" + a.getAttribute("data-md");
     a.href = "mailto:" + addr; if (a.hasAttribute("data-show")) { a.textContent = addr; }
   });
+  document.querySelectorAll("[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = document.getElementById(b.getAttribute("data-copy")); if (!t) { return; }
+      t.focus(); t.select();
+      var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy code"; }, 2000); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(t.value).then(done, function () { document.execCommand("copy"); done(); }); }
+      else { document.execCommand("copy"); done(); }
+    });
+  });
   var r = document.querySelector("meta[name=redirect-to]");
   if (r) { location.replace(r.getAttribute("content")); }
 })();

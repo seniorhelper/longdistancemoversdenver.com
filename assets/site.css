@@ -194,4 +194,10 @@ body.v-bold .hero .btn.ghost{border-color:var(--on-p);color:var(--on-p)}
   .quote-card{padding:18px 16px}
 }
 @media (min-width:1080px) and (max-width:1239px){.bar .call .lbl{display:none}.bar .call{padding:9px 11px}#site-nav a{padding:9px 8px;font-size:.9rem}.brand small{display:none}}
+/* copy-paste code box (badge code) */
+.badge-preview{margin:8px 0 18px}
+.code-box{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:8px 0 20px}
+.code-box label{display:block;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.code-box textarea{width:100%;font:14px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:calc(var(--r) * .6);padding:10px;resize:vertical}
+.code-box .copy-btn{margin-top:10px}
 
