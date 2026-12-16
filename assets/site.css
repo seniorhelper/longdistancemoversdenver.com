@@ -20,6 +20,8 @@ p,ul,ol{margin:0 0 1em}
 .bar .in{display:flex;align-items:center;gap:16px;min-height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:800 1.22rem/1 var(--hfont);letter-spacing:-.01em;white-space:nowrap;flex:none}
 .brand svg{width:36px;height:36px;flex:none}
+.brand.logo img{display:block;width:280px;height:auto;max-width:100%}
+.foot .brand.logo img{width:200px}
 .brand small{display:block;font:600 .68rem/1.2 var(--font);color:var(--mute);letter-spacing:.04em;text-transform:uppercase;margin-top:3px}
 #site-nav{margin-left:auto;display:flex;align-items:center;gap:4px;flex:none}
 #site-nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:9px 11px;border-radius:calc(var(--r) * .6);white-space:nowrap}
@@ -182,6 +184,7 @@ body.v-bold .hero .btn.ghost{border-color:var(--on-p);color:var(--on-p)}
   .quote-card .two{grid-template-columns:1fr}
   .foot .cols{grid-template-columns:1fr}
   .brand{font-size:1.08rem}.brand small{display:none}
+  .bar .brand.logo img{width:min(280px,calc(100vw - 150px))}
   .chips li{font-size:.8rem}
   /* phones: bring the quote form up the first screen */
   .hero .chips{display:none}
