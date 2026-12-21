@@ -143,4 +143,16 @@
     var nm = form.elements.name; if (nm) { setTimeout(function () { nm.focus({ preventScroll: true }); }, 400); }
     $("tt-sent").hidden = false;
   });
+
+  /* prefill from links on route guides and the weight estimator: ?miles=1035&w=3 */
+  try {
+    var qs = new URLSearchParams(location.search), qm = parseInt(qs.get("miles"), 10), qw = qs.get("w");
+    if (qm > 0 && qm < 100000) {
+      var hit = Array.prototype.filter.call(preset.options, function (o) { return o.value === String(qm); })[0];
+      if (hit) { preset.value = hit.value; }
+      miles.value = String(qm);
+    }
+    if (qw && /^[0-4]$/.test(qw)) { $("tt-weight").value = qw; }
+    if (qm > 0) { run(); }
+  } catch (e) { /* old browsers: leave the form blank */ }
 })();

@@ -4,6 +4,17 @@
 
 Farhaul is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 
+## Key facts (as of December 2026, with sources)
+
+- On a non-binding interstate estimate, a mover cannot require more than 110 percent of the estimate at delivery; the rest is billed no sooner than 30 days after delivery. Source: 49 CFR Part 375, Appendix A.
+- Shipments under 3,000 pounds may be weighed on a certified warehouse scale; you may watch the weighing and ask for a reweigh. Source: 49 CFR Part 375, Appendix A.
+- You have 9 months from delivery to file a damage claim; arbitration is mandatory for the mover on claims of $10,000 or less if you request it. Source: 49 CFR Part 375, Appendix A.
+- Released value is 60 cents per pound per article. Source: 49 CFR Part 375, Appendix A.
+- Constructive weight is 7 pounds per cubic foot of properly loaded van space. Sources: 41 CFR 302-7.13; California BHGS Maximum Rate Tariff 4; Washington UTC Tariff 15-C.
+- Federal law's definition of a household goods motor carrier excludes a carrier that only transports containers or trailers the customer loads and unloads entirely. Source: 49 U.S.C. 13102(12)(C).
+- New residents: Florida license within 30 days and title/registration within 10 days (FLHSMV); North Carolina license within 60 days, license before title and registration (NCDMV); Texas vehicle registration within 30 days and license within 90 days (TxDMV).
+- Benchmark maximum transit times by miles and weight come from the GSA Household Goods Tender of Service, section 10.2.1 (edition effective Nov 1, 2023).
+
 ## Pages
 
 - [Home](https://longdistancemoversdenver.com/): Leaving Denver for another state? Learn how interstate moves are priced and protected, then compare written estimates from up to three independent movers.
@@ -15,15 +26,20 @@ Farhaul is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 - [FAQ](https://longdistancemoversdenver.com/faq/): Answers to common questions about moving from Denver to another state: federal rules, estimates, the 110 percent rule, brokers, valuation, claims, timing and costs.
 - [How it works](https://longdistancemoversdenver.com/how-it-works/): What happens after you send Farhaul a request for a move out of Denver: the consent step, who gets your details, when movers call, and what stays your job.
 - [Pricing](https://longdistancemoversdenver.com/how-long-distance-moves-are-priced/): Weight, distance, tariffs and accessorial charges: how interstate movers price a move out of Denver, with published cost ranges and an illustrative worked example.
+- [Weight estimator](https://longdistancemoversdenver.com/how-much-does-a-move-weigh/): Interactive household shipment weight estimator: item counts times tariff cubic feet times 7 pounds per cubic foot, with weight band, scale rules and a link to the transit estimator.
 - [Brokers vs carriers](https://longdistancemoversdenver.com/moving-brokers-vs-carriers/): A moving broker sells your move; a carrier hauls it. Federal definitions, what an interstate broker must disclose, and five questions that sort it out.
+- [Container vs full service](https://longdistancemoversdenver.com/moving-container-vs-full-service/): Self-pack moving container or full-service interstate mover: who loads, how each is priced, which federal household goods rules apply, and Denver street-permit questions.
 - [Leaving Colorado](https://longdistancemoversdenver.com/moving-out-of-colorado/): Leaving Colorado for another state? A week-by-week checklist for movers, utilities, records, vehicles, voting and taxes, plus winter road notes for the drive out.
 - [Privacy Policy](https://longdistancemoversdenver.com/privacy/): How Farhaul collects, uses and protects the details you send with a moving request, and how to have them deleted.
 - [Routes](https://longdistancemoversdenver.com/routes/): Route guides for moving out of Denver: distances, interstates, passes and arrival tips for Phoenix, Dallas, Austin, Los Angeles, Seattle and more.
 - [Denver to Austin](https://longdistancemoversdenver.com/routes/denver-to-austin/): Moving from Denver to Austin? Roughly 915 miles over Raton Pass and through Amarillo and Lubbock. Route notes, Hill Country arrival tips and what to ask movers.
+- [Denver to Charlotte](https://longdistancemoversdenver.com/routes/denver-to-charlotte/): Moving from Denver to Charlotte: about 1,540 to 1,580 road miles, GSA benchmark transit 10 to 16 days by weight, North Carolina 60-day license and license-first registration order.
 - [Denver to Chicago](https://longdistancemoversdenver.com/routes/denver-to-chicago/): Moving from Denver to Chicago? About 1,000 miles on I-76 and I-80 across Nebraska and Iowa. Plains weather, Chicago walk-ups, alleys and building rules explained.
 - [Denver to Dallas](https://longdistancemoversdenver.com/routes/denver-to-dallas/): Moving from Denver to Dallas? About 790 miles across the high plains and the Texas Panhandle. Route, weather, humidity and the questions to ask interstate movers.
+- [Denver to Houston](https://longdistancemoversdenver.com/routes/denver-to-houston/): Moving from Denver to Houston: about 1,035 road miles via I-25, US 287 and I-45, GSA benchmark transit 9 to 14 days by weight, Texas 30-day registration with Harris County emissions inspection.
 - [Denver to KC](https://longdistancemoversdenver.com/routes/denver-to-kansas-city/): Moving from Denver to Kansas City? About 600 miles on I-70 across Kansas. Which side of the state line you land on, plains weather and what to ask interstate movers.
 - [Denver to LA](https://longdistancemoversdenver.com/routes/denver-to-los-angeles/): Moving from Denver to Los Angeles? About 1,015 miles on I-70 and I-15 through the Rockies, Utah and Las Vegas. Winter rules, LA access and mover questions.
+- [Denver to Orlando](https://longdistancemoversdenver.com/routes/denver-to-orlando/): Moving from Denver to Orlando: about 1,780 to 1,860 road miles, GSA benchmark transit 11 to 17 days by weight, Florida 30-day license and 10-day registration deadlines, January 1 homestead date, hurricane season.
 - [Denver to Phoenix](https://longdistancemoversdenver.com/routes/denver-to-phoenix/): Moving from Denver to Phoenix? Compare the interstate route over Raton Pass and Flagstaff with shorter two-lane options, plan for desert heat, and get mover quotes.
 - [Denver to SLC](https://longdistancemoversdenver.com/routes/denver-to-salt-lake-city/): Moving from Denver to Salt Lake City? About 515 miles, usually across Wyoming on I-80. Winter closures, wind, the Wasatch Front and what to tell interstate movers.
 - [Denver to Seattle](https://longdistancemoversdenver.com/routes/denver-to-seattle/): Moving from Denver to Seattle? About 1,280 miles on I-25, I-80 and I-84 across Wyoming, Idaho and Oregon. Wind closures, the Cascades and rainy-season moving tips.
