@@ -201,3 +201,33 @@ body.v-bold .hero .btn.ghost{border-color:var(--on-p);color:var(--on-p)}
 .code-box textarea{width:100%;font:14px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:calc(var(--r) * .6);padding:10px;resize:vertical}
 .code-box .copy-btn{margin-top:10px}
 
+/* transit estimator (delivery-windows) */
+.body .wrap>.prose{min-width:0}
+.tt{margin:0 0 2.4em;padding:24px;background:#fff;border:1px solid var(--line);border-top:6px solid var(--p);border-radius:var(--r);box-shadow:0 6px 24px rgba(18,26,51,.06)}
+.tt>h2{margin-top:0}
+.tt-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin:0 0 16px}
+.tt label{display:block;font-weight:700;font-size:.95rem;margin:0 0 4px}
+.tt input,.tt select{width:100%;min-height:46px;padding:10px 12px;border:1px solid #a9b6d6;border-radius:var(--r);background:#fff;color:var(--ink);font:inherit}
+.tt input:focus,.tt select:focus{outline:3px solid var(--a);outline-offset:1px}
+.tt .opt{font-weight:400;color:var(--mute)}
+.tt-help{display:block;font-size:.86rem;color:var(--mute);margin-top:4px}
+.tt-msg{color:#9f1239;font-weight:600;margin:10px 0 0;min-height:1px}
+.tt-out{margin:16px 0;padding:18px;background:var(--soft);border-radius:var(--r)}
+.tt-out:focus{outline:3px solid var(--a)}
+.tt-out h3{margin:0 0 .2em}
+.tt-band{color:var(--mute);margin-bottom:.6em}
+.tt-big{font-size:1.25rem;margin:.2em 0 .8em}
+.tt-big strong{color:var(--pd);font-size:1.6rem}
+.tt-bar{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px}
+.tt-bar span{width:18px;height:18px;border-radius:3px}
+.tt-bar .tt-d{background:var(--p)}
+.tt-bar .tt-x{background:var(--a)}
+.tt-dates{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0 0 12px}
+.tt-dates dt{font-weight:700}
+.tt-dates dd{margin:0}
+.tt-warn{padding:10px 14px;background:#fff4e0;border-left:4px solid var(--a)}
+.tt-table td,.tt-table th{padding:6px 10px;text-align:left}
+.tt-actions{margin:0 0 12px}
+.tt-src{font-size:.86rem;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin:12px 0 0}
+@media (max-width:640px){.tt{padding:16px 14px}.tt-grid{grid-template-columns:1fr}.tt .btn{width:100%}.tt-dates{grid-template-columns:1fr}}
+@media (max-width:560px){.bar .in{gap:10px}}
