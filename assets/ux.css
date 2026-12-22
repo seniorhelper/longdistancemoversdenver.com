@@ -61,7 +61,10 @@ body.ux-bar-on .ux-top{bottom:86px}
 @media print{.ux-bar,.ux-top,.ux-toc{display:none!important}body.ux-bar-on{padding-bottom:0}.ux-b{transform:scaleX(1)}.ux-cbar{transform:scaleY(1)}}
 
 .ux-charted caption{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.table-wrap caption{text-align:left}
+.table-wrap caption{text-align:left;padding:0 12px 8px}
+.table-wrap a[href^="tel:"]{white-space:nowrap}
+[tabindex="-1"]:focus{outline:none}
+.prose>svg{display:block;margin:6px auto 22px;max-width:100%;height:auto}
 .btn svg{flex:none}
 @media (max-width:640px){.table-wrap table:not(:has(th:nth-child(4))){min-width:0}.table-wrap th,.table-wrap td{overflow-wrap:break-word}}
 [hidden]{display:none!important}
