@@ -72,7 +72,7 @@
     return r;
   }
 
-  function fail(text, input) { $("dp-msg").textContent = text; if (input) { input.setAttribute("aria-invalid", "true"); input.focus(); } return null; }
+  function fail(text, input) { $("dp-msg").textContent = text; $("dp-out").hidden = true; $("dp-actions").hidden = true; last = null; if (input) { input.setAttribute("aria-invalid", "true"); input.focus({ preventScroll: true }); } if ($("dp-msg").scrollIntoView) { $("dp-msg").scrollIntoView({ block: "center" }); } return null; }
   function read() {
     $("dp-msg").textContent = "";
     Array.prototype.forEach.call(root.querySelectorAll("[aria-invalid]"), function (n) { n.removeAttribute("aria-invalid"); });

@@ -47,11 +47,12 @@
     var s = val("mc-sq"); method("full", "Full-service mover", s, [["Written estimate", s], ["Valuation upgrade", val("mc-sval")], ["Packing, storage, other extras not in the estimate", val("mc-sother")], own]);
     return { methods: M, est: s, kind: $("mc-skind").value, trip: trip };
   }
+  function seeMsg() { var m = $("mc-msg"); $("mc-out").hidden = true; $("mc-actions").hidden = true; last = null; if (m.scrollIntoView) { m.scrollIntoView({ block: "center" }); } }
   function run() {
     $("mc-msg").textContent = ""; Array.prototype.forEach.call(root.querySelectorAll("[aria-invalid]"), function (n) { n.removeAttribute("aria-invalid"); });
     var r;
-    try { r = calc(); } catch (e) { if (!(e instanceof Bad)) { throw e; } $("mc-msg").textContent = e.text; $(e.id).setAttribute("aria-invalid", "true"); $(e.id).focus(); return; }
-    if (!r.methods.length) { $("mc-msg").textContent = "Enter at least one quote. Leave out any method you are not considering."; $("mc-tq").focus(); return; }
+    try { r = calc(); } catch (e) { if (!(e instanceof Bad)) { throw e; } $("mc-msg").textContent = e.text; $(e.id).setAttribute("aria-invalid", "true"); $(e.id).focus({ preventScroll: true }); seeMsg(); return; }
+    if (!r.methods.length) { $("mc-msg").textContent = "Enter at least one quote. Leave out any method you are not considering."; $("mc-tq").focus({ preventScroll: true }); seeMsg(); return; }
     var out = $("mc-out"); clear(out); out.hidden = false;
     var sorted = r.methods.slice().sort(function (a, b) { return a.total - b.total; }), low = sorted[0], max = sorted[sorted.length - 1].total;
     out.appendChild(el("h3", "", sorted.length > 1 ? "Lowest total: " + low.name + ", " + usd(low.total) : low.name + ": " + usd(low.total)));

@@ -272,4 +272,4 @@ ul.sources li{margin:0 0 .5em;overflow-wrap:anywhere}
 .wt-small{font-size:.88rem;color:var(--mute);margin:6px 0 0}
 .wt-src{font-size:.86rem;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin:12px 0 0}
 @media (max-width:640px){.wt{padding:16px 12px}.wt-facts{grid-template-columns:1fr}.wt-buttons .btn,.wt-actions .btn{width:100%;white-space:normal}.wt-grid{grid-template-columns:1fr;padding:4px 10px 10px}}
-.hero-tool .btn.ghost{border-color:var(--ink);color:var(--ink)}
+body.v-bold .hero .hero-tool .btn.ghost,.hero-tool .btn.ghost{border-color:var(--ink);color:var(--ink)}
