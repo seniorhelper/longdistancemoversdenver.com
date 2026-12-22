@@ -1,4 +1,4 @@
-/* Page helpers, v1 (2026-12-22). Uses each site's own color and type variables. */
+/* Page helpers, v1.1 (2026-12-22). Uses each site's own color and type variables. */
 .ux-toc{margin:0 0 22px;padding:12px 16px;background:var(--soft);border:1px solid var(--line);border-radius:var(--r);font-size:.95rem}
 .ux-toc summary{cursor:pointer;font-weight:700;color:var(--ink)}
 .ux-toc ol{margin:10px 0 2px;padding-left:20px;columns:2;column-gap:28px}
@@ -17,7 +17,7 @@ body.ux-bar-on{padding-bottom:72px}
 .ux-top:hover,.ux-top:focus-visible{background:var(--soft)}
 body.ux-bar-on .ux-top{bottom:86px}
 
-.ux-chart{margin:22px 0 14px;padding:18px 18px 14px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r)}
+.ux-chart{box-sizing:border-box;width:100%;max-width:none;margin:22px 0 14px;padding:18px 18px 14px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r)}
 .ux-chart figcaption{font-family:var(--hfont);font-weight:700;font-size:1.05rem;color:var(--ink);margin:0 0 12px}
 .ux-key{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:0 0 12px;padding:0;font-size:.85rem;color:var(--mute)}
 .ux-key li{display:flex;align-items:center;gap:6px;margin:0}
@@ -36,13 +36,14 @@ body.ux-bar-on .ux-top{bottom:86px}
 .ux-val{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink);text-align:right;white-space:nowrap}
 .ux-row.flag .ux-b{opacity:.5;background-image:repeating-linear-gradient(135deg,transparent 0 5px,rgba(255,255,255,.55) 5px 8px)}
 .ux-chart.in .ux-b{transform:scaleX(1)}
-.ux-cols{display:flex;align-items:flex-end;gap:8px;height:240px;padding-top:6px}
-.ux-colitem{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px}
-.ux-cval{font-size:.78rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
-.ux-cbar{display:block;width:100%;max-width:64px;height:var(--h,0%);min-height:2px;background:var(--p);border-radius:4px 4px 0 0;transform:scaleY(0);transform-origin:center bottom;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ux-cols{display:flex;align-items:stretch;gap:8px;height:250px;padding-top:6px}
+.ux-colitem{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.ux-ctrack{flex:1 1 auto;min-height:0;width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:5px}
+.ux-cval{flex:none;font-size:.78rem;line-height:1.2;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.ux-cbar{flex:none;display:block;width:100%;max-width:64px;height:calc((100% - 22px) * var(--hn,0));min-height:2px;background:var(--p);border-radius:4px 4px 0 0;transform:scaleY(0);transform-origin:center bottom;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .ux-colitem.flag .ux-cbar{opacity:.5;background-image:repeating-linear-gradient(135deg,transparent 0 5px,rgba(255,255,255,.55) 5px 8px)}
 .ux-chart.in .ux-cbar{transform:scaleY(1)}
-.ux-clab{font-size:.8rem;color:var(--mute);text-align:center;overflow-wrap:anywhere}
+.ux-clab{flex:none;font-size:.8rem;line-height:1.2;min-height:2.4em;color:var(--mute);text-align:center;overflow-wrap:anywhere}
 .ux-colitem:nth-child(2) .ux-cbar,.ux-row:nth-child(2) .ux-b{transition-delay:.06s}
 .ux-colitem:nth-child(3) .ux-cbar,.ux-row:nth-child(3) .ux-b{transition-delay:.12s}
 .ux-colitem:nth-child(4) .ux-cbar,.ux-row:nth-child(4) .ux-b{transition-delay:.18s}
@@ -59,4 +60,8 @@ body.ux-bar-on .ux-top{bottom:86px}
 @media (prefers-reduced-motion:reduce){.ux-b,.ux-cbar{transition:none;transform:none}}
 @media print{.ux-bar,.ux-top,.ux-toc{display:none!important}body.ux-bar-on{padding-bottom:0}.ux-b{transform:scaleX(1)}.ux-cbar{transform:scaleY(1)}}
 
+.ux-charted caption{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.table-wrap caption{text-align:left}
+.btn svg{flex:none}
+@media (max-width:640px){.table-wrap table:not(:has(th:nth-child(4))){min-width:0}.table-wrap th,.table-wrap td{overflow-wrap:break-word}}
 [hidden]{display:none!important}

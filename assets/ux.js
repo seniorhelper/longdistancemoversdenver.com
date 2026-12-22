@@ -1,4 +1,4 @@
-/* Page helpers, v1 (2026-12-22). No network calls, nothing stored, nothing sent.
+/* Page helpers, v1.1 (2026-12-22). No network calls, nothing stored, nothing sent.
    1. Keeps the page out of other sites' frames.
    2. "On this page" list built from the article's headings.
    3. Phone-only action bar (call + quote) once the reader scrolls past the form.
@@ -53,7 +53,7 @@
     var bar = el("div", "ux-bar"); bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Quick contact");
     var call = el("a", "btn call", "Call now"); call.setAttribute("aria-label", "Call " + phone); call.href = "tel:+1" + phone.replace(/\D/g, "").replace(/^1/, "");
     bar.appendChild(call);
-    if (quote) { var q = el("a", "btn go", "Free quotes"); q.href = "#quote"; bar.appendChild(q); }
+    var q = el("a", "btn go", "Free quotes"); q.href = quote ? "#quote" : "/#quote"; bar.appendChild(q);
     bar.hidden = true; doc.body.appendChild(bar);
     var formSeen = false, typing = false, shown = false;
     function draw() {
@@ -98,10 +98,10 @@
     var body = el("div", fig.className.indexOf("ux-col") > -1 ? "ux-cols" : "ux-rows"); body.setAttribute("aria-hidden", "true");
     rows.forEach(function (r) {
       if (body.className === "ux-cols") {
-        var x = r.vals[0], c = el("div", "ux-colitem" + (r.flag ? " flag" : ""));
-        c.appendChild(el("span", "ux-cval", x.t));
-        var cb = el("span", "ux-cbar"); cb.style.setProperty("--h", Math.max(1, x.v / (max || 1) * 100).toFixed(2) + "%"); c.appendChild(cb);
-        c.appendChild(el("span", "ux-clab", r.label)); body.appendChild(c);
+        var x = r.vals[0], c = el("div", "ux-colitem" + (r.flag ? " flag" : "")), tk = el("span", "ux-ctrack");
+        tk.appendChild(el("span", "ux-cval", x.t));
+        var cb = el("span", "ux-cbar"); cb.style.setProperty("--hn", Math.max(0.01, x.v / (max || 1)).toFixed(4)); tk.appendChild(cb);
+        c.appendChild(tk); c.appendChild(el("span", "ux-clab", r.label)); body.appendChild(c);
       } else {
         var row = el("div", "ux-row" + (r.flag ? " flag" : ""));
         row.appendChild(el("span", "ux-lab", r.label));
@@ -120,6 +120,7 @@
       }
     });
     fig.appendChild(body);
+    table.classList.add("ux-charted");
     var host = table.closest(".table-wrap") || table;
     host.parentNode.insertBefore(fig, host);
     onView(fig, function () { fig.classList.add("in"); });
