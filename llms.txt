@@ -13,6 +13,10 @@ Farhaul is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 - Constructive weight is 7 pounds per cubic foot of properly loaded van space. Sources: 41 CFR 302-7.13; California BHGS Maximum Rate Tariff 4; Washington UTC Tariff 15-C.
 - Federal law's definition of a household goods motor carrier excludes a carrier that only transports containers or trailers the customer loads and unloads entirely. Source: 49 U.S.C. 13102(12)(C).
 - New residents: Florida license within 30 days and title/registration within 10 days (FLHSMV); North Carolina license within 60 days, license before title and registration (NCDMV); Texas vehicle registration within 30 days and license within 90 days (TxDMV).
+- An undeclared item worth more than $100 per pound: the mover owes at most $100 per pound for it. A claim must state a specific dollar amount. Source: Surface Transportation Board.
+- A carrier cannot allow less than nine months to file a claim or less than two years to sue, counted from its written denial. Source: 49 U.S.C. 14706(e).
+- About 206,700 people left Colorado for another state in 2024; top destinations Texas 23,000, California 15,800, Arizona 10,300. Source: Census American Community Survey via USAFacts, updated December 18, 2026.
+- Colorado's net loss to other states was 8,209 people in the year to June 30, 2026, after 12,414 the year before. Source: Census estimates via ColoradoBiz, December 18, 2026.
 - Benchmark maximum transit times by miles and weight come from the GSA Household Goods Tender of Service, section 10.2.1 (edition effective Nov 1, 2023).
 
 ## Pages
@@ -28,6 +32,10 @@ Farhaul is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 - [Pricing](https://longdistancemoversdenver.com/how-long-distance-moves-are-priced/): Weight, distance, tariffs and accessorial charges: how interstate movers price a move out of Denver, with published cost ranges and an illustrative worked example.
 - [Weight estimator](https://longdistancemoversdenver.com/how-much-does-a-move-weigh/): Interactive household shipment weight estimator: item counts times tariff cubic feet times 7 pounds per cubic foot, with weight band, scale rules and a link to the transit estimator.
 - [Brokers vs carriers](https://longdistancemoversdenver.com/moving-brokers-vs-carriers/): A moving broker sells your move; a carrier hauls it. Federal definitions, what an interstate broker must disclose, and five questions that sort it out.
+- [Damage payout calculator](https://longdistancemoversdenver.com/damage-payout-calculator/): Interactive calculator comparing what released value (60 cents per pound) and full value protection are designed to pay for the items you enter, with the $100-per-pound and $6.00-per-pound rules.
+- [Claim deadline calculator](https://longdistancemoversdenver.com/claim-deadline-calculator/): Interactive interstate claim dates from delivery, claim and denial dates: nine months, 30 days, 120 days and the two-year minimum to sue, with a calendar file.
+- [Leaving Colorado data](https://longdistancemoversdenver.com/leaving-colorado-migration-data/): Where people leaving Colorado move, with Census figures, mover-company studies, charts and what the data means for booking.
+- [Compare moving methods](https://longdistancemoversdenver.com/compare-moving-methods/): Interactive total-cost comparison of a rental truck, container, freight trailer and full-service mover from your own quotes, and who is liable for damage under each.
 - [Container vs full service](https://longdistancemoversdenver.com/moving-container-vs-full-service/): Self-pack moving container or full-service interstate mover: who loads, how each is priced, which federal household goods rules apply, and Denver street-permit questions.
 - [Leaving Colorado](https://longdistancemoversdenver.com/moving-out-of-colorado/): Leaving Colorado for another state? A week-by-week checklist for movers, utilities, records, vehicles, voting and taxes, plus winter road notes for the drive out.
 - [Privacy Policy](https://longdistancemoversdenver.com/privacy/): How Farhaul collects, uses and protects the details you send with a moving request, and how to have them deleted.
